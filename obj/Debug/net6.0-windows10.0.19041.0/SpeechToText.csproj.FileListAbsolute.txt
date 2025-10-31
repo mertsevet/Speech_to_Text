@@ -1,0 +1,5 @@
+C:\Users\Mert\Desktop\Speach to Text\obj\Debug\net6.0-windows10.0.19041.0\SpeechToText.csproj.AssemblyReference.cache
+C:\Users\Mert\Desktop\Speach to Text\obj\Debug\net6.0-windows10.0.19041.0\SpeechToText.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mert\Desktop\Speach to Text\obj\Debug\net6.0-windows10.0.19041.0\SpeechToText.AssemblyInfoInputs.cache
+C:\Users\Mert\Desktop\Speach to Text\obj\Debug\net6.0-windows10.0.19041.0\SpeechToText.AssemblyInfo.cs
+C:\Users\Mert\Desktop\Speach to Text\obj\Debug\net6.0-windows10.0.19041.0\SpeechToText.csproj.CoreCompileInputs.cache

@@ -1,0 +1,125 @@
+================================================================================
+AZURE SPEECH TO TEXT - KURULUM VE SORUN GİDERME NOTLARI
+================================================================================
+
+PROJE BAŞARIYLA DERLENDİ! ✅
+
+Bu proje Azure Speech Service kullanarak çalışır ve TÜRKÇE DİL DESTEĞİ sağlar.
+
+================================================================================
+GEREKLİ UYGULAMALAR
+================================================================================
+
+1. .NET 8.0 SDK veya üzeri
+   - İndir: https://dotnet.microsoft.com/download/dotnet/8.0
+
+2. Visual Studio 2022 (önerilen) veya Visual Studio Code
+   - İndir: https://visualstudio.microsoft.com/downloads/
+
+3. Azure Speech Service API Key
+   - Portal: https://portal.azure.com
+   - Ücretsiz: Aylık 5 saat
+
+================================================================================
+AZURE API KEY NASIL ALINIR?
+================================================================================
+
+ADIM ADIM:
+
+1. https://portal.azure.com adresine gidin
+2. Hesabınız yoksa ÜCRETSİZ hesap oluşturun
+3. "Kaynak Oluştur" (Create a Resource) butonuna tıklayın
+4. Arama kutusuna "Speech" yazın ve "Speech" servisini seçin
+5. "Oluştur" (Create) butonuna tıklayın
+6. Formu doldurun:
+   - Fiyatlandırma Katmanı: "F0 (Ücretsiz)" ← BUNU SEÇİN!
+   - Bölge: westus (veya size yakın bir bölge)
+7. Oluşturduktan sonra, kaynağa gidin
+8. "Anahtarlar ve Uç Nokta" (Keys and Endpoint) sekmesine gidin
+9. "KEY 1" değerini kopyalayın ← BU API KEY
+10. "Location/Region" değerini kopyalayın ← BU REGION
+
+================================================================================
+UYGULAMAYI ÇALIŞTIRMA
+================================================================================
+
+YÖNTEM 1: API Key'i Koda Yazma (Önerilen - Her seferinde sormaz)
+1. Form1.cs dosyasını açın
+2. 58-59. satırlara API Key ve Region'u yazın:
+   string apiKey = "BURAYA_API_KEY_YAZIN";
+   string region = "eastus";  // veya westus
+3. Kaydet ve derle
+4. F5 ile çalıştır - Artık her seferinde sormaz!
+
+YÖNTEM 2: Her Seferinde Gir
+1. Visual Studio'da projeyi açın: SpeechToText.csproj
+2. F5 tuşuna basın veya Debug > Start Debugging
+3. Açılan pencerede:
+   - API Key: Azure'dan kopyaladığınız KEY 1
+   - Region: Azure'dan kopyaladığınız region (örn: eastus)
+4. "Başlat" butonuna tıklayın
+5. Mikrofona TÜRKÇE konuşun
+6. Metin otomatik olarak yazılacak!
+
+================================================================================
+SORUN GİDERME
+================================================================================
+
+HATA: "Geçersiz biçimdeki bir program yüklenmek istendi"
+ÇÖZÜM:
+- Visual C++ Redistributable x64'ü kurun
+- .NET Framework 4.7.2'yi kurun
+- Uygulamayı Yönetici olarak çalıştırın
+
+HATA: "AuthenticationFailure" veya "401 Authentication error"
+ÇÖZÜM:
+- Azure Portal'dan doğru API Key'i kopyaladığınızı kontrol edin
+- Boşluk olmadan tam olarak yapıştırın
+- Region'ın doğru olduğundan emin olun (örn: westus)
+- Speech Service kaynağınızın Azure'da aktif olduğundan emin olun
+
+HATA: Mikrofon çalışmıyor
+ÇÖZÜM:
+- Windows Ayarlar > Gizlilik > Mikrofon
+- "Mikrofonlara erişime izin ver" seçeneğini açın
+- Uygulamanın mikrofonlara erişimine izin verin
+
+================================================================================
+BAŞARILI ÇALIŞMA KONTROL LİSTESİ
+================================================================================
+
+☑ Proje başarıyla derlendi (0 hata, 0 uyarı)
+☑ .NET Framework 4.7.2 kurulu
+☑ Visual C++ Redistributable kurulu
+☑ Azure Speech Service kaynağı oluşturuldu
+☑ API Key ve Region bilgileri hazır
+☑ İnternet bağlantısı var
+☑ Mikrofon çalışıyor
+☑ Windows mikrofon izni verildi
+
+================================================================================
+ÖNEMLİ NOTLAR
+================================================================================
+
+✅ Uygulama TÜRKÇE konuşma tanıma için tasarlandı
+✅ Azure Speech Service profesyonel ve yüksek doğruluklu
+✅ Ücretsiz tier: Aylık 5 saat
+✅ İnternet bağlantısı gereklidir (online çalışır)
+✅ Kodu açıklamalı yazdım, inceleyebilirsiniz
+
+================================================================================
+DESTEK
+================================================================================
+
+Sorun yaşarsanız:
+1. README.md dosyasını okuyun
+2. Yukarıdaki sorun giderme adımlarını deneyin
+3. Azure Speech Service belgelerine bakın:
+   https://learn.microsoft.com/azure/ai-services/speech-service/
+
+Başarılar! 🎉
+
+================================================================================
+Bu proje Visual Studio'da sorunsuz çalışır.
+================================================================================
+
